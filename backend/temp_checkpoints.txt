@@ -1,0 +1,44 @@
+Hospital Management System - Page Checkpoints
+1. Login Page (Common)
+- Select role (Patient / Doctor / Lab / Pharmacy / Billing / Admin)
+- Patient: Name, Phone, Password
+- Staff: Unique ID, Password
+- Login button
+- Redirect based on role
+2. Patient Registration Page
+- Enter Name, Phone, Password, Age, Gender
+- Generate Unique Patient ID
+- Save details to database
+- Redirect to login
+3. Patient Dashboard
+- View list of available doctors
+- Book appointment
+- View appointments
+- View prescriptions
+- View lab reports
+- View billing history
+4. Doctor Dashboard
+- View today's appointments
+- Search patient by ID
+- View patient history and reports
+- Add test request (send to lab)
+- Add prescription (send to pharmacy)
+5. Lab Dashboard
+- Search patient by ID
+- View assigned tests
+- Upload test reports
+- Update status
+6. Pharmacy Dashboard
+- Search patient by ID
+- View prescriptions
+- Mark medicines as dispensed
+7. Billing Dashboard
+- Search patient by ID
+- Fetch consultation, tests, medicines
+- Generate total bill
+- Save bill and mark as paid
+8. Admin Dashboard
+- Create staff accounts (Doctor, Lab, Pharmacy, Billing)
+- Assign unique IDs
+- View all users
+- Manage system

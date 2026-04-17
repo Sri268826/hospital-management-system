@@ -1,0 +1,44 @@
+Normal | Hospital Management System – Project Documentation
+Normal | System Modules / Dashboards
+Normal | The system consists of the following five main dashboards:
+Normal | Patient Dashboard 
+Normal | Doctor Dashboard 
+Normal | Pharmacy Dashboard 
+Normal | Diagnosis Dashboard 
+Normal | Billing Dashboard 
+Normal | Admin Dashboard
+Normal | Module Descriptions
+Normal | 1.Patient Dashboard
+Normal |   Patients can enter required details such as name, age, and other personal information. 
+Normal |   After registration, the system generates a unique Patient ID and token number. 
+Normal |   Patients can use their ID to: 
+Normal | View available doctors 
+Normal | Access basic consultation details
+Normal | 2.Doctor Dashboard
+Normal |   Doctors can search for patients using the Patient ID. 
+Normal |   View complete patient history. 
+Normal |   Add medical notes and observations. 
+Normal |   Recommend diagnostic tests if required.
+Normal | 3.Pharmacy Dashboard
+Normal |   Pharmacists can enter the Patient ID to retrieve prescriptions. 
+Normal |   Displays suggested medicines prescribed by doctors. 
+Normal |   Ensures accurate and efficient medicine dispensing.
+Normal | 4.Diagnosis Dashboard
+Normal |   Records and manages diagnostic tests recommended by doctors. 
+Normal |   Stores and displays test results for reference. 
+Normal |   Helps in tracking patient diagnosis history.
+Normal | 5.Billing Dashboard
+Normal |   Displays complete billing details including: 
+Normal | Doctor consultation fees 
+Normal | Laboratory/test charges 
+Normal | Medicine costs 
+Normal |   Generates a consolidated bill for the patient.
+Normal | 6.Admin Dashboard
+Normal | Displays total number of: 
+Normal | Patients 
+Normal | Doctors 
+Normal | Acts as a centralized monitoring and management panel. 
+Normal | Technology Stack
+Normal | Frontend: React.js with Tailwind CSS 
+Normal | Backend: Django 
+Normal | Database: PostgreSQL
